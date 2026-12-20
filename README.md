@@ -2,10 +2,6 @@
 
 *Developer in the making, working across backend, cloud and integrations. Fascinated by how all the pieces fit together, from APIs to the infrastructure they run on.*
 
-***CURRENTLY:***
-- Automating Anturi API deployments with GitHub Actions
-- Learning Azure by building Golfbotti's infrastructure
-
 *Final year Business Information Technology student*
 
 ***PROJECTS:***
